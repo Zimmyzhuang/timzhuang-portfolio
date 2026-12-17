@@ -1,58 +1,19 @@
-# Tim Zhuang's Portfolio
+# Tim Zhuang’s Portfolio
 
-A personal portfolio website showcasing my work as a Software Engineering student at UC Irvine. Built with a cyberpunk-inspired aesthetic featuring smooth animations and dark/light mode support.
+A blank starting point built with Next.js, TypeScript, and Tailwind CSS.
 
-## 🛠 Tech Stack
+## Development
 
-- **Framework**: Next.js 14 (React)
-- **Styling**: Tailwind CSS
-- **Animations**: Framer Motion
-- **Language**: TypeScript
-- **Deployment**: Vercel
-
-## 🚀 Run Locally
-
-```bash
-# Clone the repository
-git clone https://github.com/Zimmyzhuang/portfolio.git
-
-# Navigate to project
-cd portfolio
-
-# Install dependencies
+```sh
 npm install
-
-# Start development server
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Open http://localhost:3000. The homepage is intentionally blank.
 
-## 🔗 Live Site
+## Production build
 
-**[timzhuang.com](https://timzhuang.com)**
-
-## ✨ Features
-
-- Cyberpunk-themed UI with neon accents
-- Smooth scroll-based fade animations
-- Dark/Light mode toggle
-- Responsive design
-- Contact form with Formspree integration
-- Animated intro screen
-
-## 📁 Project Structure
-
+```sh
+npm run build
+npm start
 ```
-src/
-├── app/           # Next.js app router
-├── components/    # React components
-│   ├── Hero.tsx
-│   ├── Projects.tsx
-│   ├── About.tsx
-│   ├── Contact.tsx
-│   └── ...
-└── ...
-```
-
-Copyright © 2026 Tim Zhuang
