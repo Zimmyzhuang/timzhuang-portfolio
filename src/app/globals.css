@@ -2,11 +2,18 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer base {
+  a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+  a:hover { text-decoration: underline; text-underline-offset: 4px; }
+}
+
+.portfolio-terminal {
+  font-family: Menlo, Consolas, "Liberation Mono", monospace;
+}
+
 html,
-body {
-  margin: 0;
-  min-height: 100%;
-  background: #fff;
-  color: #000;
-  font-family: Arial, sans-serif;
+.portfolio-terminal .overflow-y-auto {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(212 168 181 / 32%) transparent;
+  color-scheme: dark;
 }
